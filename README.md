@@ -18,11 +18,15 @@ Tidetrace is a standalone Chrome MV3 extension for Threads patrol workflows: key
 
 ## Install
 
-1. Open `chrome://extensions`.
-2. Enable Developer mode.
-3. Choose Load unpacked.
-4. Select this folder: `C:\Users\User\Desktop\AIWORK\tidetrace`.
-5. Open Threads and click the Tidetrace floating button.
+1. Clone the repo:
+   ```powershell
+   git clone https://github.com/zaxardery8011-design/tidetrace.git
+   ```
+2. Open `chrome://extensions`.
+3. Enable Developer mode.
+4. Choose Load unpacked.
+5. Select this folder: `<the cloned tidetrace folder>`.
+6. Open Threads and click the Tidetrace floating button.
 
 No build step is required. This is plain MV3, vanilla JavaScript, CSS, and static assets.
 
