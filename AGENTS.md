@@ -107,13 +107,3 @@ Tidetrace is a standalone end-user tool on this account — it is neither the en
 7. **i18n**: when you add a UI string, add the key to every `_locales/*/messages.json`, not just one.
 
 守則：送出前使用者確認、驗了才說完成、選擇器只改 `selectors.js`、金鑰不外流、護欄不拆、不加相依與權限、新字串要補齊各語系。
-
----
-
-## Known doc gaps (found while drafting, 2026-09-23)
-
-- "Replied tracking" marks a post as replied when the text is copied or filled into the box (`executeReply` → `markAsReplied`), not when the user actually posts. Dashboard "replied" counts interactions, not published replies.
-- README does not mention the eight bundled locales. `en` and `zh_TW` have 76 message keys; `es`, `hi`, `ja`, `ko`, `vi`, `zh_CN` have 59, so those six show some v1.1 UI in English (`i18n.js` falls back to `_locales/en/messages.json` for missing keys).
-- The Gemini call passes the API key as a `?key=` URL query parameter (`ai_reply.js`); README's risk notice covers storage but not this.
-
-已知落差：「已回覆」是填入即記、非實際發出；README 未提 8 語系且 6 個語系缺 17 個 key（退回英文顯示）；Gemini 金鑰走 URL query。
