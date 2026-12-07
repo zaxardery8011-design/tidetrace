@@ -1,5 +1,7 @@
 # Tidetrace / 潮痕
 
+> **Reference only, not maintained.**
+
 Patrol the feed. Reply on the tide.
 
 Tidetrace is a standalone Chrome MV3 extension for Threads patrol workflows: keyword highlighting, replied-post tracking, quick replies, random short phrases, and BYOK AI reply suggestions.
