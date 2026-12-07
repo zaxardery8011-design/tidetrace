@@ -1,6 +1,8 @@
 # Tidetrace / 潮痕
 
 > **Reference only, not maintained.**
+>
+> **現在的定位：** 這個 repo 參考用，不再維護。
 
 Patrol the feed. Reply on the tide.
 
